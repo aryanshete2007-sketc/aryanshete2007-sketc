@@ -25,7 +25,7 @@ I enjoy exploring how systems work, understanding security vulnerabilities, and 
 | Programming | Python, SQL |
 | Operating Systems | Linux, Windows |
 | Networking | TCP/IP, Networking Fundamentals |
-| Security Tools | Nmap |
+| Security Tools | Nmap | Wireshark | Burp Suite
 | Web Development | HTML, CSS, Flask |
 | Security Concepts | Phishing Detection, Network Security |
 
