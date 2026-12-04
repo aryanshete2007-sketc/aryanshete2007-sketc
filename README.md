@@ -88,12 +88,13 @@ Tilak Maharashtra Vidyapeeth
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aryanshete2007-sketc&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanshete2007-sketc&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=aryanshete2007-sketc&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aryanshete2007-sketc&layout=compact&theme=tokyonight)
 
 ---
+
+
 
 ## 🤝 Let's Connect
 
