@@ -58,8 +58,26 @@ I enjoy exploring how systems work, understanding security vulnerabilities, and 
 
 ## 🎓 Education
 
-**B.Sc. Cyber Security**  
-Tilak Maharashtra Vidyapeeth
+### B.Sc. Cyber Security
+**Tilak Maharashtra Vidyapeeth, Pune**
+
+- Currently pursuing Third Year (TY)
+- Semester I SGPA: 6.70
+- Semester II SGPA: 7.65
+- Semester III SGPA: 6.70
+- Semester IV SGPA: 6.90
+- Semester V: Currently pursuing
+
+### N. N. Paliwala Junior College (HSC)
+Maharashtra State Board | Commerce
+- Year: 2024
+- Percentage: 67.67%
+
+### K. A. Bhatia High School  (SSC)
+Maharashtra State Board
+- Year: 2022
+- Percentage: 83.60%
+
 
 ## 🤝 Connect With Me
 
