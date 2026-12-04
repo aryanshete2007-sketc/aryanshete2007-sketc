@@ -86,11 +86,18 @@ Tilak Maharashtra Vidyapeeth
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=aryanshete2007-sketc&show_icons=true&theme=tokyonight)
+<p align="center">
+  <a href="https://github.com/aryanshete2007-sketc">
+    <img src="https://img.shields.io/badge/View_My_GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aryanshete2007-sketc&layout=compact&theme=tokyonight)
+<p align="center">
+  Explore my repositories, projects and contributions on GitHub.
+</p>
 
 ---
 
